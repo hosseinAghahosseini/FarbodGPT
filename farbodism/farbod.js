@@ -42,7 +42,8 @@ class Farbodism {
             "The Good, The Bad and The Ugly",
             "City of God (2002)",
             "The Battle of Algiers",
-            "The Silence of the Lambs"
+            "The Silence of the Lambs",
+			"The Godzilla (1954)"
         ];
 
         //animeKnowledge
@@ -78,7 +79,8 @@ class Farbodism {
             "Chopin - Marche Funebre",
             "Schubert - Piano Trio In E Flat, Op. 100",
             "J.S. Bach - BWV 1031 Es Flute-Sonata 2 Siciliano",
-            "Ifukube Akira - Godzilla Theme"
+            "Ifukube Akira - Godzilla Theme",
+			"Mussorgsky - Pictures at an Exhibition"
         ];
 
         //foodKnowledge
@@ -118,38 +120,38 @@ class Farbodism {
         ];
 
         let i = Math.floor(Math.random() * (knowledgeSize + 1));
-        if (i == knowledgeSize) {
-            let link = "https://furfallin.ir/" + Farbodism.generateFurfallinPost();
-            return `بشین <a href="${link}" target="_blank">این پست تصادفی</a> از سایت فرفالین رو مطالعه کن.`;
-        }
+		if (i == knowledgeSize) {
+			let link = "https://furfallin.ir/" + Farbodism.generateFurfallinPost();
+			return `بشین <a href="${link}" target="_blank">این پست تصادفی</a> از سایت فرفالین رو مطالعه کن.`;
+		}
 
-        let j = Math.floor(Math.random() * knowledge[i].length);
-        let selectedChoice = knowledge[i][j];
+		let j = Math.floor(Math.random() * knowledge[i].length);
+		let selectedChoice = knowledge[i][j];
 
-        if (i == 0) //game
-        {
-            return `بشین ${selectedChoice} بازی کن.`;
-        }
-        else if (i == 1) //movie
-        {
-            return `بشین فیلم سینمایی ${selectedChoice} رو ببین.`;
-        }
-        else if (i == 2) //anime
-        {
-            return `بشین انیمه ${selectedChoice} رو ببین.`;
-        }
-        else if (i == 3) //music
-        {
-            return `بشین قطعه‌ی موسیقی ${selectedChoice} رو گوش بده.`;
-        }
-        else if (i == 4) //food
-        {
-            return `ایده‌ی بدی نیست اگه یه ${selectedChoice} بخوری.`;
-        }
-        else if (i == 5 || i == 6) //documentary
-        {
-            return selectedChoice;
-        }
+		if (i == 0) //game
+		{
+			return `بشین ${selectedChoice} بازی کن.`;
+		}
+		else if (i == 1) //movie
+		{
+			return `بشین فیلم سینمایی ${selectedChoice} رو ببین.`;
+		}
+		else if (i == 2) //anime
+		{
+			return `بشین انیمه ${selectedChoice} رو ببین.`;
+		}
+		else if (i == 3) //music
+		{
+			return `بشین قطعه‌ی موسیقی ${selectedChoice} رو گوش بده.`;
+		}
+		else if (i == 4) //food
+		{
+			return `ایده‌ی بدی نیست اگه یه ${selectedChoice} بخوری.`;
+		}
+		else if (i == 5 || i == 6) //documentary
+		{
+			return selectedChoice;
+		}
         //else if (i == 7) {
         //    link = "https://furfallin.ir/" + this.generateFurfallinPost();
         //    return `<span>بشین <a href="${link}">این پست</a> از سایت فرفالین رو مطالعه کن.</span>`;
@@ -169,7 +171,7 @@ class Farbodism {
             "Portal/Music",
             "Portal/Dialog",
             "Portal/Radio",
-            "Portal/Books",
+			"Portal/Books",
             "PMDB",
             "Chat",
             "Portal/MovieOnHDD",
@@ -284,7 +286,7 @@ class Farbodism {
             "Article?id=4131",
             "Article?id=4132",
             "Article?id=4133",
-            "/Chat?id=2&password=silence+my+brother",
+			"/Chat?id=2&password=silence+my+brother",
             "Article?id=4134", //needs link farsi
             "Article?id=5134",
             "Article?id=5135",
@@ -345,10 +347,10 @@ class Farbodism {
             "Article?id=7189",
             "Article?id=7190",
             "Article?id=7191",
-            "Article?id=7192"
+            "Article?id=7192",
+            "Article?id=7193"
         ];
 
         return furfallinKnowledge[Math.floor(Math.random() * furfallinKnowledge.length)];
     }
-
 }
