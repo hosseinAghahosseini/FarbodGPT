@@ -45,6 +45,13 @@
     <link rel="stylesheet" href="./farbodism/css/bootstrap2.min.css">
     <link rel="stylesheet" href="./farbodism/css/style-phone.css" importance="high" media="screen and (max-width: 767px)" />
     <link rel="stylesheet" href="./farbodism/css/style-pc.css" media="screen and (min-width: 768px)" />
+    <style>
+        #scrollUp{
+            left: 20px !important;
+            bottom: 20px !important;
+            right: unset !important;
+        }
+    </style>
 
     <script src="./farbodism/farbod.js"></script>
     <script>
@@ -395,8 +402,20 @@
     <link href="./farbodism/js//font-awesome.min.css" rel="stylesheet">
     <!-- Active js -->
     <script src="./farbodism/js/active.js"></script>
-    <a id="scrollUp" href="#top" style="position: fixed; z-index: 2147483647; display: block;">↑</a>
     <script src="./farbodism/js/lazysizes.min.js"></script>
+
+    <script>
+        window.onload = ()=> {
+            var scroll = document.getElementById('scrollUp');
+            scroll.style.boxShadow = '0px 0px 4px rebeccapurple';
+            scroll.style.background = 'rgba(244, 233, 255, 0.92)';
+            scroll.style.borderRadius = '50%';
+            scroll.style.padding = '0.05em 0.7em';
+            scroll.style.color = 'rebeccapurple';
+            scroll.style.fontSize = '22px';
+            scroll.innerHTML = '⇑';
+        }
+    </script>
 
     <!-- pwa -->
     <script>
